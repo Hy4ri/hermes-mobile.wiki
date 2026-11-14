@@ -1,4 +1,3 @@
-# TLS and mTLS
 
 ## Manual HTTPS client certificates (mTLS)
 

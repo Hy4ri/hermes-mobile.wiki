@@ -1,4 +1,3 @@
-# Connecting to Hermes
 
 Hermes Mobile talks to the Hermes dashboard. Start the dashboard on the host, then sign in from the app.
 

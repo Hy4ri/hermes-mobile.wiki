@@ -1,4 +1,3 @@
-# Chat drafts and launcher shortcuts
 
 ## Unsent text drafts
 

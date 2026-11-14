@@ -1,4 +1,3 @@
-# Building from source
 
 ## Prerequisites
 

@@ -1,4 +1,3 @@
-# App lock and profile lock
 
 ## App lock
 

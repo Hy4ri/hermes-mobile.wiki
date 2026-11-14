@@ -1,4 +1,3 @@
-# SSH tunnel
 
 If the dashboard is bound to loopback on its own host, or the phone cannot route to it, the app can carry the session over SSH instead of exposing the
 gateway. Configure it from **SSH tunnel** on the sign-in screen (next to **Custom headers**) or from **Settings → Connection → SSH tunnel**.

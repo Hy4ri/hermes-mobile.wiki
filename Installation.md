@@ -1,4 +1,3 @@
-# Installation
 
 Install Hermes Mobile from [F-Droid](https://f-droid.org/packages/com.m57.hermescontrol/), from [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fadd%2Fhttps%3A%2F%2Fgithub.com%2FHy4ri%2Fhermes-mobile), or download the APK from the [latest GitHub release](https://github.com/Hy4ri/hermes-mobile/releases/latest).
 

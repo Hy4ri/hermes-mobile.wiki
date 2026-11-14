@@ -1,4 +1,3 @@
-# Cloudflare Access and custom headers
 
 ## Cloudflare Access
 
