@@ -1,10 +1,10 @@
 
 ## Cloudflare Access
 
-1. Enter your dashboard's HTTPS URL on the login screen.
+1. Enter your Webapp's HTTPS URL on the login screen.
 2. Tap **Custom headers**, then **Add Cloudflare headers**.
 3. Enter your service token's `CF-Access-Client-Id` and `CF-Access-Client-Secret` values.
-4. Tap **Save**. The app probes the dashboard again, then shows the Hermes login fields.
+4. Tap **Save**. The app probes the server again, then shows the Hermes login fields.
 
 Your [Cloudflare Access policy](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/)
 must accept the service token. These headers authenticate with Cloudflare; you still

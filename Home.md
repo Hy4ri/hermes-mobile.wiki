@@ -1,11 +1,11 @@
 # Hermes Mobile wiki
 
-Hermes Mobile is a native Android app for your [Hermes Agent](https://hermes-agent.nousresearch.com). It connects to the Hermes dashboard (REST API and WebSocket gateway).
+Hermes Mobile is a native Android app for your [Hermes Agent](https://hermesagent.com). It connects to the Hermes gateway Webapp (REST API and WebSocket gateway).
 
 ## Get started
 
 - [Installation](Installation): install the app and verify release APKs.
-- [Connecting to Hermes](Connecting-to-Hermes): start the dashboard and sign in.
+- [Connecting to Hermes](Connecting-to-Hermes): start the gateway Webapp and sign in.
 
 ## Connection and security
 
